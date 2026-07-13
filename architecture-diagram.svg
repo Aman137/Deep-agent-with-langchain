@@ -1,0 +1,87 @@
+<svg viewBox="0 0 1200 640" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0f1130"/>
+    <stop offset="100%" stop-color="#1c1440"/>
+  </linearGradient>
+  <filter id="softshadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+  </filter>
+  <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.35"/>
+    <stop offset="100%" stop-color="#7c5cff" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<rect x="0" y="0" width="1200" height="640" fill="url(#bg)" />
+<ellipse cx="600" cy="60" rx="500" ry="120" fill="url(#glow)" />
+
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#7c5cff"/></marker>
+<text x="600" y="55" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff">Deep Agents Chatbot — Architecture</text>
+<g filter="url(#softshadow)">
+<polygon points="120,120 340,120 340,190 120,190" fill="#7c5cff" />
+<polygon points="120,120 340,120 366,107.0 146,107.0" fill="#8b6bff" />
+<polygon points="340,120 366,107.0 366,177.0 340,190" fill="#6a4fd6" />
+</g>
+<text x="230.0" y="149.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Streamlit Chat UI</text>
+<text x="230.0" y="167.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#e8ecff">chat + sidebar config</text>
+<g filter="url(#softshadow)">
+<polygon points="430,120 650,120 650,190 430,190" fill="#7c5cff" />
+<polygon points="430,120 650,120 676,107.0 456,107.0" fill="#8b6bff" />
+<polygon points="650,120 676,107.0 676,177.0 650,190" fill="#6a4fd6" />
+</g>
+<text x="540.0" y="149.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Deep Agent Core</text>
+<text x="540.0" y="167.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#e8ecff">create_deep_agent()</text>
+<g filter="url(#softshadow)">
+<polygon points="740,120 960,120 960,190 740,190" fill="#ff7043" />
+<polygon points="740,120 960,120 986,107.0 766,107.0" fill="#ff8a5c" />
+<polygon points="960,120 986,107.0 986,177.0 960,190" fill="#d65f2f" />
+</g>
+<text x="850.0" y="149.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">LangGraph Runtime</text>
+<text x="850.0" y="167.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#e8ecff">checkpointer + graph</text>
+<line x1="330" y1="205" x2="330" y2="260" stroke="#7c5cff" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="150" y="290" font-family="Segoe UI" font-size="16" font-weight="700" fill="#a9b3ff">Backends (pluggable storage)</text>
+<g filter="url(#softshadow)">
+<polygon points="120,310 320,310 320,380 120,380" fill="#31c199" />
+<polygon points="120,310 320,310 342,299.0 142,299.0" fill="#41d1a8" />
+<polygon points="320,310 342,299.0 342,369.0 320,380" fill="#279d7c" />
+</g>
+<text x="220.0" y="339.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">StateBackend</text>
+<text x="220.0" y="357.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9" fill="#e8ecff">in-state / per thread</text>
+<g filter="url(#softshadow)">
+<polygon points="400,310 600,310 600,380 400,380" fill="#31c199" />
+<polygon points="400,310 600,310 622,299.0 422,299.0" fill="#41d1a8" />
+<polygon points="600,310 622,299.0 622,369.0 600,380" fill="#279d7c" />
+</g>
+<text x="500.0" y="339.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">FilesystemBackend</text>
+<text x="500.0" y="357.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9" fill="#e8ecff">real disk, sandboxed</text>
+<g filter="url(#softshadow)">
+<polygon points="680,310 880,310 880,380 680,380" fill="#31c199" />
+<polygon points="680,310 880,310 902,299.0 702,299.0" fill="#41d1a8" />
+<polygon points="880,310 902,299.0 902,369.0 880,380" fill="#279d7c" />
+</g>
+<text x="780.0" y="339.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">StoreBackend</text>
+<text x="780.0" y="357.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9" fill="#e8ecff">cross-thread memory</text>
+<text x="150" y="470" font-family="Segoe UI" font-size="16" font-weight="700" fill="#a9b3ff">Subagents &amp; Tools</text>
+<g filter="url(#softshadow)">
+<polygon points="120,490 340,490 340,560 120,560" fill="#f4b942" />
+<polygon points="120,490 340,490 362,479.0 142,479.0" fill="#ffd166" />
+<polygon points="340,490 362,479.0 362,549.0 340,560" fill="#d6a83f" />
+</g>
+<text x="230.0" y="519.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">research-agent</text>
+<text x="230.0" y="537.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9" fill="#e8ecff">web research + citations</text>
+<g filter="url(#softshadow)">
+<polygon points="400,490 640,490 640,560 400,560" fill="#f4b942" />
+<polygon points="400,490 640,490 662,479.0 422,479.0" fill="#ffd166" />
+<polygon points="640,490 662,479.0 662,549.0 640,560" fill="#d6a83f" />
+</g>
+<text x="520.0" y="519.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#ffffff">structured-researcher</text>
+<text x="520.0" y="537.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="8" fill="#e8ecff">Pydantic response_format</text>
+<g filter="url(#softshadow)">
+<polygon points="700,490 920,490 920,560 700,560" fill="#f45571" />
+<polygon points="700,490 920,490 942,479.0 722,479.0" fill="#ff6b81" />
+<polygon points="920,490 942,479.0 942,549.0 920,560" fill="#d6455f" />
+</g>
+<text x="810.0" y="519.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff">internet_search</text>
+<text x="810.0" y="537.0" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9" fill="#e8ecff">Tavily web search API</text>
+</svg>
